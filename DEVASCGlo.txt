@@ -1,0 +1,3 @@
+Lanz is on his way to passing the sem4 Devnet DEVASC exam
+Lanz is beginning to understand git!
+The line Lanz is AWESOME was added originally while in the feature branch
